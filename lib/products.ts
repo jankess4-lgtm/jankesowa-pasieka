@@ -112,7 +112,7 @@ export const products: Product[] = [
     name: "Zestaw 2 słoików miodu – 2 × 900 ml (2 × 1,2 kg)",
     slug: "zestaw-2-sloikow-miodu-900ml",
     description: "Dwa duże słoiki miodu 1,2 kg do wyboru za 95 zł – od 5 zł taniej niż przy zakupie osobno, z darmową wysyłką.",
-    longDescription: "Zestaw dwóch dużych słoików miodu 900 ml (1,2 kg) z naszej pasieki w Topolnie. Sam wybierasz dwa rodzaje spośród dostępnych miodów – możesz też wziąć dwa takie same. Płacisz 95 zł, zawsze taniej niż dwa duże słoiki osobno: przy wielokwiatowym i rzepakowo-mniszkowym (po 50 zł) oszczędzasz 5 zł, przy dwóch akacjach (po 60 zł) – 25 zł, a przy mieszance 50 zł i 60 zł – 15 zł. Wysyłka jest darmowa (od 95 zł wartości produktów). Miód naturalny, niepasteryzowany, w szklanych słoikach.",
+    longDescription: "Zestaw dwóch dużych słoików miodu 900 ml (1,2 kg) z naszej pasieki w Topolnie. Sam wybierasz dwa rodzaje spośród dostępnych miodów – możesz też wziąć dwa takie same. Płacisz 95 zł, zawsze taniej niż dwa duże słoiki osobno: przy wielokwiatowym i rzepakowo-mniszkowym (po 50 zł) oszczędzasz 5 zł, przy dwóch akacjach (po 60 zł) – 25 zł, a przy mieszance 50 zł i 60 zł – 15 zł. Wysyłka jest darmowa (od 60 zł wartości produktów). Miód naturalny, niepasteryzowany, w szklanych słoikach.",
     price: 95,
     unit: "2 × 900 ml (2 × 1,2 kg)",
     category: "zestawy",
@@ -125,8 +125,8 @@ export const products: Product[] = [
     id: 21,
     name: "Zestaw 3 małych słoików miodu – 3 × 350 ml (3 × 0,49 kg)",
     slug: "zestaw-3-malych-sloikow-miodu-350ml",
-    description: "Trzy małe słoiki miodu 0,49 kg do wyboru za 80 zł zamiast 90 zł – oszczędzasz 10 zł, a wysyłka kosztuje tyle samo co za jeden słoik.",
-    longDescription: "Zestaw trzech małych słoików miodu 350 ml (0,49 kg) z naszej pasieki w Topolnie. Sam wybierasz trzy miody spośród dostępnych – możesz też wziąć kilka takich samych. Płacisz 80 zł zamiast 90 zł za trzy pojedyncze słoiki, czyli oszczędzasz 10 zł, a wysyłka kosztuje tyle samo co za jeden słoik. To ładny pomysł na prezent i dobry sposób, żeby spróbować kilku rodzajów miodu. Miód naturalny, niepasteryzowany, w szklanych słoikach.",
+    description: "Trzy małe słoiki miodu 0,49 kg do wyboru za 80 zł zamiast 90 zł – oszczędzasz 10 zł, a wysyłka jest darmowa.",
+    longDescription: "Zestaw trzech małych słoików miodu 350 ml (0,49 kg) z naszej pasieki w Topolnie. Sam wybierasz trzy miody spośród dostępnych – możesz też wziąć kilka takich samych. Płacisz 80 zł zamiast 90 zł za trzy pojedyncze słoiki, czyli oszczędzasz 10 zł, a wysyłka jest darmowa. To ładny pomysł na prezent i dobry sposób, żeby spróbować kilku rodzajów miodu. Miód naturalny, niepasteryzowany, w szklanych słoikach.",
     price: 80,
     unit: "3 × 350 ml (3 × 0,49 kg)",
     category: "zestawy",
@@ -139,8 +139,8 @@ export const products: Product[] = [
     id: 22,
     name: "Zestaw świąteczny – 3 małe słoiki miodu w pudełku z kokardą",
     slug: "zestaw-swiateczny-3-male-sloiki",
-    description: "Trzy małe słoiki miodu (po 0,49 kg) w pudełku przewiązanym kokardą. Gotowy prezent z pasieki na święta – odmiany wybierasz sam.",
-    longDescription: "Zestaw świąteczny z naszej pasieki w Topolnie: trzy słoiki miodu 350 ml (0,49 kg) w pudełku przewiązanym kokardą. Sam wybierasz odmiany spośród tych, które właśnie mamy – możesz też wziąć kilka takich samych. To spokojny, praktyczny prezent na stół, bez kombinowania z pakowaniem. Miód naturalny, niepasteryzowany, w szklanych słoikach. Pudełko i kokarda są w cenie.",
+    description: "Trzy małe słoiki miodu (po 0,49 kg) w pudełku przewiązanym kokardą. Gotowy prezent z pasieki na święta – odmiany wybierasz sam. Wysyłka jest darmowa.",
+    longDescription: "Zestaw świąteczny z naszej pasieki w Topolnie: trzy słoiki miodu 350 ml (0,49 kg) w pudełku przewiązanym kokardą. Sam wybierasz odmiany spośród tych, które właśnie mamy – możesz też wziąć kilka takich samych. To spokojny, praktyczny prezent na stół, bez kombinowania z pakowaniem. Wysyłka jest darmowa. Miód naturalny, niepasteryzowany, w szklanych słoikach. Pudełko i kokarda są w cenie.",
     price: 89,
     unit: "3 × 350 ml (3 × 0,49 kg)",
     category: "zestawy",
@@ -154,7 +154,7 @@ export const products: Product[] = [
     name: "Zestaw 3 dużych słoików miodu – 3 × 900 ml (3 × 1,2 kg)",
     slug: "zestaw-3-duzych-sloikow-miodu-900ml",
     description: "Trzy duże słoiki miodu 1,2 kg do wyboru za 135 zł zamiast 150 zł – oszczędzasz 15 zł. 3,6 kg miodu, a wysyłka jest już darmowa.",
-    longDescription: "Zestaw trzech dużych słoików miodu 900 ml (1,2 kg) z naszej pasieki w Topolnie. Sam wybierasz trzy rodzaje spośród dostępnych miodów – możesz też wziąć kilka takich samych. Płacisz 135 zł zamiast 150 zł za trzy słoiki po 50 zł (wielokwiatowy albo rzepakowo-mniszkowy), czyli oszczędzasz 15 zł. Jeśli w zestawie będzie miód akacjowy (60 zł za słoik), oszczędzasz jeszcze więcej, a cena zestawu zostaje 135 zł. To 3,6 kg miodu, więc wysyłka jest darmowa (od 95 zł wartości produktów). Miód naturalny, niepasteryzowany, w szklanych słoikach.",
+    longDescription: "Zestaw trzech dużych słoików miodu 900 ml (1,2 kg) z naszej pasieki w Topolnie. Sam wybierasz trzy rodzaje spośród dostępnych miodów – możesz też wziąć kilka takich samych. Płacisz 135 zł zamiast 150 zł za trzy słoiki po 50 zł (wielokwiatowy albo rzepakowo-mniszkowy), czyli oszczędzasz 15 zł. Jeśli w zestawie będzie miód akacjowy (60 zł za słoik), oszczędzasz jeszcze więcej, a cena zestawu zostaje 135 zł. To 3,6 kg miodu, więc wysyłka jest darmowa (od 60 zł wartości produktów). Miód naturalny, niepasteryzowany, w szklanych słoikach.",
     price: 135,
     unit: "3 × 900 ml (3 × 1,2 kg)",
     category: "zestawy",
@@ -589,7 +589,7 @@ export function makeCandleBundleCartProduct(b: CandleBundleConfig, ids: number[]
 export const PACKAGE_UNITS = 8;
 export const PACKAGE_MAX_SMALL = 6;
 export const PACKING_NOTE =
-  "Dla bezpieczeństwa słoików pakujemy maks. 4 duże (1,2 kg) albo 6 małych słoików w jednej paczce (1 duży = 2 małe). Większe zamówienie wyślemy w kilku paczkach. Poniżej 95 zł wartości produktów koszt dostawy liczony jest za każdą paczkę; od 95 zł wysyłka jest darmowa.";
+  "Dla bezpieczeństwa słoików pakujemy maks. 4 duże (1,2 kg) albo 6 małych słoików w jednej paczce (1 duży = 2 małe). Większe zamówienie wyślemy w kilku paczkach. Poniżej 60 zł wartości produktów koszt dostawy liczony jest za każdą paczkę; od 60 zł wysyłka jest darmowa.";
 
 /** Ile paczek potrzeba dla podanej liczby dużych i małych słoików oraz innych produktów */
 export function packagesNeeded(large: number, small: number, other = 0): number {

@@ -21,12 +21,12 @@ export const blogPosts: BlogPost[] = [
     slug: "miod-na-grudniowe-wieczory-i-pod-choinke",
     title: "Miód na grudniowe wieczory i pod choinkę",
     description:
-      "Miód z pasieki na Kujawach na grudzień: zimowy stół, zestawy na prezent, darmowa wysyłka od 95 zł i wskazówka, kiedy zamówić, żeby zdążyć na święta.",
+      "Miód z pasieki na Kujawach na grudzień: zimowy stół, zestawy na prezent, darmowa wysyłka od 60 zł i wskazówka, kiedy zamówić, żeby zdążyć na święta.",
     date: "2026-11-23",
     image: "/images/pasieka/ramka-miod.webp",
     imageAlt: "Ramka z miodem z Jankesowej Pasieki w Topolnie – na grudniowy stół i pod choinkę",
     intro:
-      "W grudniu w pasiece robi się cicho. Pszczoły siedzą już w kłębie zimowym, a tegoroczny miód dawno jest w słoikach. To spokojny czas, żeby pomyśleć o zimowym stole i o prezencie, z którego ktoś będzie korzystał jeszcze długo po świętach. W tym tekście podpowiadam, co z naszej pasieki w Topolnie, na Kujawach, dobrze sprawdza się zimą, jak złożyć zamówienie z darmową wysyłką od 95 zł i kiedy je wysłać, żeby zdążyło pod choinkę. O tym, jak dobrać odmianę do konkretnej osoby, pisałem już osobno – tu skupiam się na grudniu, zestawach i praktycznym zamówieniu.",
+      "W grudniu w pasiece robi się cicho. Pszczoły siedzą już w kłębie zimowym, a tegoroczny miód dawno jest w słoikach. To spokojny czas, żeby pomyśleć o zimowym stole i o prezencie, z którego ktoś będzie korzystał jeszcze długo po świętach. W tym tekście podpowiadam, co z naszej pasieki w Topolnie, na Kujawach, dobrze sprawdza się zimą, jak złożyć zamówienie z darmową wysyłką od 60 zł i kiedy je wysłać, żeby zdążyło pod choinkę. O tym, jak dobrać odmianę do konkretnej osoby, pisałem już osobno – tu skupiam się na grudniu, zestawach i praktycznym zamówieniu.",
     sections: [
       {
         heading: "Zima w pasiece",
@@ -44,11 +44,11 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "Zestawy na prezent i darmowa wysyłka od 95 zł",
+        heading: "Zestawy na prezent i darmowa wysyłka od 60 zł",
         paragraphs: [
           "Najwygodniejszym prezentem z pasieki jest zwykle zestaw. Odmiany kompletujesz sam spośród tych, które właśnie mamy – można wziąć kilka takich samych albo wymieszać.",
           "[Zestaw dwóch dużych słoików](/produkty/zestaw-2-sloikow-miodu-900ml) (2 × 1,2 kg) kosztuje 95 zł i od razu łapie się na darmową wysyłkę. [Zestaw trzech dużych](/produkty/zestaw-3-duzych-sloikow-miodu-900ml) to już 3,6 kg miodu za 135 zł zamiast 150 zł – też z darmową przesyłką. [Zestaw trzech małych słoików](/produkty/zestaw-3-malych-sloikow-miodu-350ml) za 80 zł jest zręczny, gdy chcesz pokazać kilka smaków bez dużego zapasu. Na święta jest też [zestaw świąteczny](/produkty/zestaw-swiateczny-3-male-sloiki): trzy małe słoiki w pudełku z kokardą za 89 zł, gotowe do wręczenia.",
-          "Od 95 zł wartości produktów wysyłka jest darmowa, niezależnie od tego, czy w koszyku jest zestaw, czy słoiki złożone osobno. Poniżej tego progu paczkomat InPost kosztuje 14 zł, a kurier 16 zł. Zestaw świąteczny za 89 zł i zestaw trzech małych za 80 zł samego progu jeszcze nie osiągają – jeśli chcesz darmową przesyłkę, wystarczy dodać na przykład [świecę z wosku](/produkty#swiece) albo jeden mały słoik. Świece też wliczają się do tego progu.",
+          "Od 60 zł wartości produktów wysyłka jest darmowa, niezależnie od tego, czy w koszyku jest zestaw, czy słoiki złożone osobno. Poniżej tego progu paczkomat InPost kosztuje 14 zł, a kurier 16 zł. Zestaw świąteczny za 89 zł i zestaw trzech małych za 80 zł już łapią się na darmową przesyłkę. Duży słoik rzepakowo-mniszkowy albo wielokwiatowy za 50 zł jest jeszcze 10 zł poniżej progu – wystarczy dodać na przykład [mały słoik](/produkty) albo [świecę z wosku](/produkty#swiece). Świece też wliczają się do tego progu.",
         ],
       },
       {
@@ -61,7 +61,7 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     cta: {
-      text: "Zamów miód na grudniowy stół i pod choinkę w sklepie Jankesowej Pasieki. Wysyłka w całej Polsce, od 95 zł darmowa. Odbiór w Topolnie, w Bydgoszczy i w Świeciu.",
+      text: "Zamów miód na grudniowy stół i pod choinkę w sklepie Jankesowej Pasieki. Wysyłka w całej Polsce, od 60 zł darmowa. Odbiór w Topolnie, w Bydgoszczy i w Świeciu.",
       links: [
         { href: "/produkty/zestaw-2-sloikow-miodu-900ml", label: "Zestaw 2 dużych słoików – 95 zł, z darmową wysyłką" },
         { href: "/produkty/zestaw-swiateczny-3-male-sloiki", label: "Zestaw świąteczny – 89 zł" },
@@ -112,7 +112,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Zestawy – gdy nie chcesz stawiać na jedną odmianę",
         paragraphs: [
           "Najwygodniejszym prezentem na święta jest często zestaw. Zamiast zgadywać, czy ktoś woli akację, czy wielokwiatowy, można dać kilka mniejszych albo dwa lub trzy duże słoiki i pozwolić, żeby domownicy porównali smaki przy wspólnym stole.",
-          "[Zestaw 3 dużych słoików miodu](/produkty/zestaw-3-duzych-sloikow-miodu-900ml) (3 × 1,2 kg) kosztuje 135 zł zamiast 150 zł – oszczędzasz 15 zł, a wysyłka jest już darmowa, bo wartość przekracza 95 zł. To 3,6 kg miodu: wyraźny prezent dla rodziny albo solidny zapas na zimę. [Zestaw dwóch słoików 900 ml](/produkty/zestaw-2-sloikow-miodu-900ml) (95 zł) jest trochę mniejszy, ale też rodzinny i również z darmową wysyłką. [Zestaw trzech małych słoików 350 ml](/produkty/zestaw-3-malych-sloikow-miodu-350ml) (80 zł) jest zręczny, gdy chcesz pokazać różnorodność bez dużego słoika. Na święta jest też [zestaw świąteczny](/produkty/zestaw-swiateczny-3-male-sloiki): trzy małe słoiki w pudełku z kokardą za 89 zł – gotowy prezent, bez dodatkowego pakowania.",
+          "[Zestaw 3 dużych słoików miodu](/produkty/zestaw-3-duzych-sloikow-miodu-900ml) (3 × 1,2 kg) kosztuje 135 zł zamiast 150 zł – oszczędzasz 15 zł, a wysyłka jest już darmowa, bo wartość przekracza 60 zł. To 3,6 kg miodu: wyraźny prezent dla rodziny albo solidny zapas na zimę. [Zestaw dwóch słoików 900 ml](/produkty/zestaw-2-sloikow-miodu-900ml) (95 zł) jest trochę mniejszy, ale też rodzinny i również z darmową wysyłką. [Zestaw trzech małych słoików 350 ml](/produkty/zestaw-3-malych-sloikow-miodu-350ml) (80 zł) jest zręczny, gdy chcesz pokazać różnorodność bez dużego słoika. Na święta jest też [zestaw świąteczny](/produkty/zestaw-swiateczny-3-male-sloiki): trzy małe słoiki w pudełku z kokardą za 89 zł – gotowy prezent, bez dodatkowego pakowania.",
           "W sklepie zestaw kompletujesz z dostępnych odmian. Jeśli któregoś miodu chwilowo nie ma, wybierzesz spośród tych, które właśnie są w magazynie. To proste i uczciwe: prezent jedzie taki, jaki naprawdę mamy w pasiece, a nie na zamówienie z hurtowni.",
         ],
       },
@@ -120,7 +120,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Na co zwrócić uwagę przed zamówieniem",
         paragraphs: [
           "Kilka praktycznych rzeczy, o których warto pamiętać, zanim miód trafi pod choinkę.",
-          "Po pierwsze, czas dostawy. Wysyłamy w ciągu 1–3 dni roboczych, do Paczkomatu InPost (14 zł) albo kurierem (16 zł), a przy zamówieniu za co najmniej 95 zł wysyłka jest darmowa. Przy zamówieniach świątecznych lepiej nie zostawiać tego na ostatnią chwilę – grudzień bywa intensywny zarówno w poczcie, jak i u przewoźników. Aktualne koszty i terminy zawsze widać w koszyku przed płatnością.",
+          "Po pierwsze, czas dostawy. Wysyłamy w ciągu 1–3 dni roboczych, do Paczkomatu InPost (14 zł) albo kurierem (16 zł), a przy zamówieniu za co najmniej 60 zł wysyłka jest darmowa. Przy zamówieniach świątecznych lepiej nie zostawiać tego na ostatnią chwilę – grudzień bywa intensywny zarówno w poczcie, jak i u przewoźników. Aktualne koszty i terminy zawsze widać w koszyku przed płatnością.",
           "Po drugie, odbiór osobisty. Miód można odebrać w pasiece w Topolnie (po umówieniu), w Bydgoszczy przy ul. Jagiellońskiej koło hotelu City (w dni robocze po 15:00, po wcześniejszym telefonie) oraz w Świeciu (zawsze po wcześniejszym kontakcie). To wygodne, jeśli prezent ma trafić do kogoś z Bydgoszczy, Torunia albo ze Świecia i chcesz uniknąć przesyłki.",
           "Po trzecie, krystalizacja. Miód naturalny z czasem gęstnieje – jedne odmiany szybciej, inne wolniej. To naturalny proces, nie oznaka zepsucia. Jeśli chcesz, żeby słoik w dniu wręczenia był bardziej płynny, akacja zwykle dłużej taka pozostaje. Rzepakowo-mniszkowy raczej będzie już kremowy, i właśnie tak go lubi wiele osób.",
           "Po czwarte, przechowywanie. Wystarczy suche, zacienione miejsce, bez silnych zapachów w pobliżu. Nie trzeba trzymać miodu w lodówce. Przy okazji wręczenia można dopisać na kartce tę jedną wskazówkę – bywa przydatna, zwłaszcza gdy obdarowujesz kogoś, kto bierze miód rzadziej.",
@@ -185,7 +185,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Na zimę i pod choinkę",
         paragraphs: [
-          "Jeśli chcesz mieć naturalny miód na całą zimę, do herbaty z cytryną albo na prezent pod choinkę, to dobry moment, żeby go zamówić. W sklepie duży słoik wielokwiatowego albo rzepakowo-mniszkowego kosztuje 50 zł, akacjowego 60 zł. Wysyłamy paczkomatem (14 zł) lub kurierem (16 zł), a od 95 zł wartości produktów wysyłka jest darmowa.",
+          "Jeśli chcesz mieć naturalny miód na całą zimę, do herbaty z cytryną albo na prezent pod choinkę, to dobry moment, żeby go zamówić. W sklepie duży słoik wielokwiatowego albo rzepakowo-mniszkowego kosztuje 50 zł, akacjowego 60 zł. Wysyłamy paczkomatem (14 zł) lub kurierem (16 zł), a od 60 zł wartości produktów wysyłka jest darmowa.",
           "Można też odebrać osobiście: w pasiece w Topolnie (po umówieniu), w Bydgoszczy przy ul. Jagiellońskiej koło hotelu City (w dni robocze po 15:00, po telefonie) oraz w Świeciu (zawsze po wcześniejszym kontakcie). Dla mieszkańców Świecia, powiatu świeckiego oraz Chełmna i okolic duży słoik 1,2 kg kosztuje 45 zł przy odbiorze osobistym po umówieniu telefonicznym – do 31 grudnia 2026 r. Ta cena nie dotyczy zamówień przez sklep.",
           "Jeśli chcesz zrobić większy zapas, [zestaw 3 dużych słoików miodu](/produkty/zestaw-3-duzych-sloikow-miodu-900ml) (3 × 1,2 kg) jest za 135 zł zamiast 150 zł. Oszczędzasz 15 zł, a wysyłka jest już darmowa.",
         ],
@@ -351,7 +351,7 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     cta: {
-      text: "Nasz miód mniszkowo-rzepakowy pochodzi z wiosennych pożytków wokół Topolna nad Wisłą. Duży słoik 1,2 kg kosztuje 50 zł. Możesz zamówić z wysyłką (darmowa od 95 zł) albo odebrać w pasiece w Topolnie, w Bydgoszczy lub w Świeciu – zawsze po umówieniu.",
+      text: "Nasz miód mniszkowo-rzepakowy pochodzi z wiosennych pożytków wokół Topolna nad Wisłą. Duży słoik 1,2 kg kosztuje 50 zł. Możesz zamówić z wysyłką (darmowa od 60 zł) albo odebrać w pasiece w Topolnie, w Bydgoszczy lub w Świeciu – zawsze po umówieniu.",
       links: [
         { href: "/produkty/miod-rzepakowo-mniszkowy-900ml", label: "Miód mniszkowo-rzepakowy 1,2 kg – 50 zł" },
         { href: "/produkty/miod-rzepakowo-mniszkowy-350ml", label: "Miód mniszkowo-rzepakowy 0,49 kg" },
@@ -498,7 +498,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Wysyłka miodu w całej Polsce",
         paragraphs: [
-          "Miód możesz zamówić przez nasz sklep internetowy i opłacić kartą, BLIK-iem lub Przelewy24. Wysyłamy do Paczkomatów InPost (14 zł) oraz kurierem na wskazany adres (16 zł). Od 95 zł wartości produktów wysyłka jest darmowa. Słoiki pakujemy starannie, żeby dotarły w całości.",
+          "Miód możesz zamówić przez nasz sklep internetowy i opłacić kartą, BLIK-iem lub Przelewy24. Wysyłamy do Paczkomatów InPost (14 zł) oraz kurierem na wskazany adres (16 zł). Od 60 zł wartości produktów wysyłka jest darmowa. Słoiki pakujemy starannie, żeby dotarły w całości.",
           "Jeśli chcesz większy zapas, w sklepie jest [zestaw 3 dużych słoików miodu](/produkty/zestaw-3-duzych-sloikow-miodu-900ml): 3 × 1,2 kg za 135 zł zamiast 150 zł. Oszczędzasz 15 zł, a wysyłka jest już darmowa. Rodzaje wybierasz sam spośród tych, które właśnie mamy.",
         ],
       },

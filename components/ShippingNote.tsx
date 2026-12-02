@@ -1,3 +1,5 @@
+import { FREE_SHIPPING_THRESHOLD } from "@/lib/shipping";
+
 export default function ShippingNote({
   className = "",
   compact = false,
@@ -11,13 +13,13 @@ export default function ShippingNote({
     >
       <p className={compact ? "leading-snug" : "leading-relaxed"}>
         <span className="font-medium">Dostawa:</span> paczkomat 14 zł · kurier 16 zł ·
-        odbiór osobisty 0 zł. <span className="font-medium">Darmowa wysyłka od 95 zł</span> wartości produktów.
+        odbiór osobisty 0 zł. <span className="font-medium">Darmowa wysyłka od {FREE_SHIPPING_THRESHOLD} zł</span> wartości produktów.
       </p>
       {!compact && (
         <p className="mt-1.5 text-xs text-brand-brown/70 leading-relaxed">
           W zestawie trzech dużych słoików (135 zł zamiast 150 zł) wysyłka jest już darmowa.
           W zestawie dwóch dużych (95 zł) wysyłka też jest darmowa.
-          W zestawie trzech małych (80 zł) do darmowej brakuje 15 zł.
+          W zestawie trzech małych (80 zł) i w zestawie świątecznym (89 zł) wysyłka również jest darmowa.
         </p>
       )}
     </div>

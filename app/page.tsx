@@ -121,7 +121,7 @@ export default async function HomePage() {
               <h2 className="font-serif text-3xl sm:text-4xl text-brand-brown tracking-tight">Miody i zestawy</h2>
               <p className="mt-2 text-sm text-[#374151] max-w-xl">
                 Zestaw trzech dużych słoików 1,2 kg za 135 zł zamiast 150 zł — oszczędzasz 15 zł, a wysyłka jest darmowa.
-                Są też zestawy dwóch dużych słoików za 95 zł (także z darmową wysyłką) i trzech małych za 80 zł.
+                Są też zestawy dwóch dużych słoików za 95 zł i trzech małych za 80 zł – w obu wysyłka jest już darmowa.
               </p>
             </div>
             <Link href="/produkty" className="hidden md:block text-sm font-medium text-brand-gold hover:underline">
@@ -162,7 +162,7 @@ export default async function HomePage() {
               <div className="uppercase text-xs tracking-[2px] text-brand-gold mb-2">Z NASZEJ PASIEKI</div>
               <h2 className="font-serif text-3xl text-brand-brown tracking-tight mb-3">Świece z wosku pszczelego</h2>
               <p className="text-sm leading-relaxed text-[#374151] mb-4">
-                Ręcznie odlewane z naszego wosku, z pasieki w Topolnie na Kujawach. Wliczają się do darmowej wysyłki od 95 zł.
+                Ręcznie odlewane z naszego wosku, z pasieki w Topolnie na Kujawach. Wliczają się do darmowej wysyłki od 60 zł.
               </p>
               <span className="text-sm font-medium text-brand-gold">Zobacz świece →</span>
             </div>

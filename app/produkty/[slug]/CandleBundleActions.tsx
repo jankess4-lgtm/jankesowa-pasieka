@@ -98,7 +98,7 @@ export default function CandleBundleActions({ bundleId }: { bundleId: number }) 
         Możesz wybrać kilka takich samych świec.
         {payPrice >= FREE_SHIPPING_THRESHOLD
           ? " W tym zestawie wysyłka jest już darmowa."
-          : " Świece wliczają się do darmowej wysyłki od 95 zł."}
+          : ` Świece wliczają się do darmowej wysyłki od ${FREE_SHIPPING_THRESHOLD} zł.`}
       </p>
 
       <div className="lg:hidden fixed inset-x-0 bottom-0 z-30 border-t border-brand-brown/15 bg-[#F5EDE4]/95 backdrop-blur-md px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] shadow-[0_-6px_20px_rgba(60,40,20,0.10)]">

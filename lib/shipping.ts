@@ -1,6 +1,6 @@
 export const SHIPPING_PARCEL = 14;
 export const SHIPPING_COURIER = 16;
-export const FREE_SHIPPING_THRESHOLD = 95;
+export const FREE_SHIPPING_THRESHOLD = 60;
 
 export type DeliveryMethod = "address" | "parcel" | "pickup";
 

@@ -94,7 +94,7 @@ export default async function HomePage() {
                 Skala barw miodów
               </a>
             </div>
-            <div className="hero-rise mt-7 flex flex-wrap items-center gap-x-4 gap-y-2 text-[11px] sm:text-xs uppercase tracking-[0.16em] text-[#eadfca]/85" style={{ animationDelay: "0.32s" }}>
+            <div className="hero-rise mt-7 flex flex-nowrap items-center whitespace-nowrap gap-x-1.5 min-[400px]:gap-x-2.5 sm:gap-x-4 text-[9px] min-[360px]:text-[10px] min-[400px]:text-[11px] sm:text-xs uppercase tracking-[0.06em] min-[400px]:tracking-[0.12em] sm:tracking-[0.16em] text-[#eadfca]/85" style={{ animationDelay: "0.32s" }}>
               <span>Ręcznie</span>
               <span className="text-[#f0a81c]" aria-hidden>•</span>
               <span>Bez pasteryzacji</span>

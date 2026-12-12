@@ -15,9 +15,10 @@ export default function Footer() {
             <Image
               src="/logo.png"
               alt="Jankesowa Pasieka"
-              width={160}
+              width={48}
               height={48}
-              className="h-12 w-auto object-contain"
+              sizes="48px"
+              className="h-12 w-12 rounded-full object-contain"
             />
             <span
               className="text-[#FDF6E3] text-base md:text-lg tracking-[0.5px] font-bold"

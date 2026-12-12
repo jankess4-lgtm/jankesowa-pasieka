@@ -1,7 +1,7 @@
 // Fixed 404 - correct App Router structure
 // Recreated layout, page, globals from scratch with full Jankesowa Pasieka content (hero, products, about, contact) + Navbar/Footer
 import type { Metadata } from "next";
-import { Inter, Playfair_Display, Satisfy } from "next/font/google";
+import { DM_Sans, Fraunces } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "sonner";
 import { Analytics } from "@vercel/analytics/next";
@@ -14,23 +14,18 @@ import AdsClickIdCapture from "@/components/AdsClickIdCapture";
 import { CONSENT_STORAGE_KEY } from "@/lib/consent";
 import { organizationJsonLd, jsonLdString } from "@/lib/structured-data";
 
-const inter = Inter({
+// Nagłówki: Fraunces (ciepła, redakcyjna antykwa). Tekst: DM Sans.
+const dmSans = DM_Sans({
   subsets: ["latin", "latin-ext"],
-  variable: "--font-inter",
-  weight: ["400", "500", "600", "700"],
+  variable: "--font-dm-sans",
+  display: "swap",
 });
 
-const playfair = Playfair_Display({
+const fraunces = Fraunces({
   subsets: ["latin", "latin-ext"],
-  variable: "--font-playfair",
-  weight: ["400", "500", "600", "700"],
-  style: ["normal", "italic"],
-});
-
-const satisfy = Satisfy({
-  subsets: ["latin"],
-  weight: ["400"],
-  variable: "--font-satisfy",
+  variable: "--font-fraunces",
+  display: "swap",
+  axes: ["opsz"],
 });
 
 export const metadata: Metadata = {
@@ -50,14 +45,13 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image", images: ["/og-image.jpg"] },
   icons: {
+    // Małe pliki zamiast 1,9 MB logo.png wczytywanego kilka razy jako favicon.
     icon: [
-      { url: "/logo.png", sizes: "16x16", type: "image/png" },
-      { url: "/logo.png", sizes: "32x32", type: "image/png" },
-      { url: "/logo.png", sizes: "192x192", type: "image/png" },
-      { url: "/logo.png", sizes: "512x512", type: "image/png" },
+      { url: "/icon-48.png", sizes: "48x48", type: "image/png" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
     ],
     apple: [
-      { url: "/logo.png", sizes: "180x180", type: "image/png" },
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
     ],
   },
 };
@@ -68,7 +62,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pl" className={`${inter.variable} ${playfair.variable} ${satisfy.variable}`}>
+    <html lang="pl" className={`${dmSans.variable} ${fraunces.variable}`}>
       <head>
         <script
           type="application/ld+json"
@@ -106,7 +100,7 @@ export default function RootLayout({
           }}
         />
       </head>
-      <body className="min-h-screen bg-[#F5EDE4] text-[#1F2937] antialiased">
+      <body className="min-h-screen bg-[#fbf7f0] text-[#1F2937] antialiased">
         <GoogleAdsScripts />
         <AdsClickIdCapture />
         <AnnouncementBar />

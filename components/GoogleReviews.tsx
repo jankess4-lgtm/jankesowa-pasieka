@@ -5,7 +5,7 @@ import type { ShopReview } from "@/lib/google-reviews";
 function Stars({ count = 5 }: { count?: number }) {
   const full = Math.max(0, Math.min(5, Math.round(count)));
   return (
-    <div className="flex items-center gap-0.5" aria-label={`${full} na 5 gwiazdek`}>
+    <span className="flex items-center gap-0.5" aria-label={`${full} na 5 gwiazdek`}>
       {Array.from({ length: 5 }).map((_, i) => (
         <Star
           key={i}
@@ -17,7 +17,7 @@ function Stars({ count = 5 }: { count?: number }) {
           aria-hidden
         />
       ))}
-    </div>
+    </span>
   );
 }
 

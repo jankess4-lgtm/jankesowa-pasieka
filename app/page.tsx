@@ -1,4 +1,3 @@
-import ChristmasGiftLink from "@/components/ChristmasGiftLink";
 import ShippingNote from "@/components/ShippingNote";
 import Link from "next/link";
 import { Button } from "@/components/ui/Button";
@@ -11,6 +10,11 @@ import PasiekaGallery from "@/components/PasiekaGallery";
 import GoogleReviews from "@/components/GoogleReviews";
 import { getGoogleReviews } from "@/lib/google-reviews";
 import { GOOGLE_WRITE_REVIEW_URL, GOOGLE_PROFILE_URL } from "@/lib/google-profile";
+import HoneyScale from "@/components/HoneyScale";
+import GiftSection from "@/components/GiftSection";
+import Faq from "@/components/Faq";
+import Reveal from "@/components/Reveal";
+import { getHoneyScale } from "@/lib/honey-scale";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -21,6 +25,7 @@ export const metadata: Metadata = {
 export const revalidate = 86400;
 
 const featuredProducts = getHomepageFeaturedProducts();
+const honeyScale = getHoneyScale();
 
 const GOOGLE_REVIEW_URL = GOOGLE_WRITE_REVIEW_URL;
 
@@ -51,53 +56,56 @@ export default async function HomePage() {
   const googleReviews = await getGoogleReviews();
 
   return (
-    <div className="bg-[#F5EDE4]">
-      <section className="relative flex items-center justify-center overflow-hidden py-10 sm:py-14 min-h-[280px] sm:min-h-[320px] sm:h-[42vh] sm:max-h-[420px]">
+    <div className="bg-[#fbf7f0]">
+      <section className="relative isolate overflow-hidden bg-[#140c05] text-[#fbf7f0]">
         <Image
           src="/images/pasieka/ramka-miod-hero.webp"
           alt="Ramka z zasklepionym i płynnym miodem oraz pszczołami z Jankesowej Pasieki"
           fill
-          className="object-cover object-center"
+          className="object-cover object-[65%_50%]"
           sizes="100vw"
-          quality={80}
+          quality={70}
           priority
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/65 via-black/50 to-black/70" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#140c05]/70 via-[#140c05]/65 to-[#140c05]/90 md:bg-gradient-to-r md:from-[#140c05] md:via-[#140c05]/85 md:to-[#140c05]/15" />
 
-        <div className="relative z-10 max-w-4xl px-6 text-center text-white">
-          <div className="inline-block px-4 py-1 rounded-full bg-white/10 backdrop-blur text-[10px] sm:text-xs tracking-[3px] mb-3 border border-white/30">
-            TERENY NADWIŚLAŃSKIE KUJAW
-          </div>
-
-          <h1 className="font-serif text-[40px] sm:text-[64px] leading-[0.94] tracking-[-1.5px] mb-3">
-            Jankesowa<br />Pasieka
-          </h1>
-          <p className="text-lg sm:text-2xl font-light tracking-tight text-white/90 mb-6">
-            Najczystsze miody prosto z ula
-          </p>
-
-          <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <Link href="/produkty">
-              <Button size="lg" className="w-full sm:w-auto text-base px-8 py-3 shadow-xl border-2 border-transparent">
-                Zobacz ofertę
-              </Button>
-            </Link>
-            <Link href="/o-nas">
-              <Button
-                size="lg"
-                className="w-full sm:w-auto text-base px-8 py-3 !bg-white !text-brand-brown !border-2 !border-white shadow-xl hover:!bg-[#F5EDE4] hover:!text-brand-brown"
+        <div className="relative z-10 mx-auto max-w-6xl px-6 py-16 sm:py-24 lg:py-28">
+          <div className="max-w-xl">
+            <div className="hero-rise text-[11px] sm:text-xs uppercase tracking-[0.22em] text-[#f0a81c]">
+              Jankesowa Pasieka · Topolno · od 2019
+            </div>
+            <h1 className="hero-rise mt-4 font-serif text-[38px] sm:text-6xl leading-[1.05] tracking-tight" style={{ animationDelay: "0.08s" }}>
+              Miód prosto z pasieki na Kujawach
+            </h1>
+            <p className="hero-rise mt-5 text-base sm:text-lg leading-relaxed text-[#eadfca]" style={{ animationDelay: "0.16s" }}>
+              Rodzinna pasieka znad Wisły. Miód wirujemy na zimno i rozlewamy ręcznie, bez pasteryzacji i bez pośredników.
+            </p>
+            <div className="hero-rise mt-8 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: "0.24s" }}>
+              <a
+                href="#oferta"
+                className="inline-flex items-center justify-center rounded-md bg-[#d98a12] px-8 py-3.5 text-base font-medium text-[#140c05] shadow-lg transition hover:bg-[#f0a81c]"
               >
-                Poznaj naszą pasiekę
-              </Button>
-            </Link>
-          </div>
-          <div className="mt-5 text-[10px] leading-relaxed tracking-[0.14em] sm:tracking-widest text-white/85 px-1">
-            RĘCZNIE • BEZ PASTERYZACJI • BEZ POŚREDNIKÓW
+                Zobacz nasze miody
+              </a>
+              <a
+                href="#skala-miodow"
+                className="inline-flex items-center justify-center rounded-md border border-[#fbf7f0]/40 px-8 py-3.5 text-base font-medium text-[#fbf7f0] transition hover:border-[#f0a81c] hover:text-[#f0a81c]"
+              >
+                Skala barw miodów
+              </a>
+            </div>
+            <div className="hero-rise mt-7 flex flex-wrap items-center gap-x-4 gap-y-2 text-[11px] sm:text-xs uppercase tracking-[0.16em] text-[#eadfca]/85" style={{ animationDelay: "0.32s" }}>
+              <span>Ręcznie</span>
+              <span className="text-[#f0a81c]" aria-hidden>•</span>
+              <span>Bez pasteryzacji</span>
+              <span className="text-[#f0a81c]" aria-hidden>•</span>
+              <span>Bez pośredników</span>
+            </div>
           </div>
         </div>
       </section>
 
-      <div className="border-b border-brand-brown/10 bg-white py-4">
+      <div className="border-b border-[#e6d9c3] bg-[#fbf7f0] py-4">
         <ul className="max-w-6xl mx-auto px-6 grid grid-cols-2 gap-x-4 gap-y-2.5 text-[11px] sm:text-sm text-brand-brown/80 tracking-wide md:flex md:flex-wrap md:justify-center md:items-center md:gap-0 md:tracking-wider">
           {["RODZINNA PASIEKA", "NATURALNY WOSK", "BEZ CUKRU DODANEGO", "KUJAWY NAD WIŚLĄ"].map((label, i) => (
             <li key={label} className="flex items-center gap-2 min-w-0 md:px-1">
@@ -113,12 +121,12 @@ export default async function HomePage() {
         </ul>
       </div>
 
-      <section className="bg-white py-10 border-b border-brand-brown/10">
+      <section id="oferta" className="scroll-mt-28 bg-[#fbf7f0] py-12 sm:py-16 border-b border-brand-brown/10">
         <div className="max-w-7xl mx-auto px-6">
           <div className="flex items-end justify-between mb-5">
             <div>
-              <div className="uppercase text-xs tracking-[2px] text-brand-gold mb-1">DOSTĘPNE TERAZ</div>
-              <h2 className="font-serif text-3xl sm:text-4xl text-brand-brown tracking-tight">Miody i zestawy</h2>
+              <div className="uppercase text-xs tracking-[0.2em] text-[#9a5b08] mb-1">Dostępne teraz</div>
+              <h2 className="font-serif text-3xl sm:text-4xl text-[#2a1a0a] tracking-tight">Miody i zestawy</h2>
               <p className="mt-2 text-sm text-[#374151] max-w-xl">
                 Zestaw trzech dużych słoików 1,2 kg za 135 zł zamiast 150 zł — oszczędzasz 15 zł, a wysyłka jest darmowa.
                 Są też zestawy dwóch dużych słoików za 95 zł i trzech małych za 80 zł – w obu wysyłka jest już darmowa.
@@ -143,31 +151,53 @@ export default async function HomePage() {
             </Link>
           </div>
 
-          <ChristmasGiftLink />
-
-          <Link
-            href="/produkty#swiece"
-            className="mt-12 grid md:grid-cols-2 gap-0 bg-[#F5EDE4] border border-brand-brown/10 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-shadow"
-          >
-            <div className="relative aspect-[5/4] min-h-[220px]">
-              <Image
-                src="/images/swiece/swiece-wszystkie-5x4-foto.webp"
-                alt="Ręcznie odlewane świece z wosku pszczelego z Jankesowej Pasieki"
-                fill
-                className="object-cover"
-                sizes="(max-width: 768px) 100vw, 50vw"
-              />
-            </div>
-            <div className="p-7 sm:p-9 flex flex-col justify-center">
-              <div className="uppercase text-xs tracking-[2px] text-brand-gold mb-2">Z NASZEJ PASIEKI</div>
-              <h2 className="font-serif text-3xl text-brand-brown tracking-tight mb-3">Świece z wosku pszczelego</h2>
-              <p className="text-sm leading-relaxed text-[#374151] mb-4">
-                Ręcznie odlewane z naszego wosku, z pasieki w Topolnie na Kujawach. Wliczają się do darmowej wysyłki od 60 zł.
-              </p>
-              <span className="text-sm font-medium text-brand-gold">Zobacz świece →</span>
-            </div>
-          </Link>
         </div>
+      </section>
+
+      <section id="skala-miodow" className="scroll-mt-28 bg-[#1c1208] py-14 sm:py-20 text-[#fbf7f0]">
+        <div className="mx-auto max-w-4xl px-6">
+          <Reveal>
+            <div className="text-center">
+              <div className="uppercase text-xs tracking-[0.2em] text-[#f0a81c] mb-2">Od jasnego do ciemniejszego</div>
+              <h2 className="font-serif text-3xl sm:text-4xl tracking-tight">Skala barw naszych miodów</h2>
+              <p className="mx-auto mt-3 max-w-xl text-[15px] leading-relaxed text-[#e9dcc4]">
+                Kolor miodu zależy od kwiatów, z których pszczoły zbierają nektar. Poniżej miody, które mamy teraz w sprzedaży.
+                Kliknij odmianę, żeby poznać ją bliżej.
+              </p>
+            </div>
+            <HoneyScale items={honeyScale} />
+          </Reveal>
+        </div>
+      </section>
+
+      <GiftSection />
+
+      <section className="bg-[#F5EDE4] py-12 sm:py-14 border-b border-brand-brown/10">
+        <div className="mx-auto max-w-6xl px-6">
+          <div className="mb-4 text-xs uppercase tracking-[0.2em] text-[#9a5b08]">Dodatek z naszej pasieki</div>
+            <Link
+              href="/produkty#swiece"
+              className="grid md:grid-cols-2 gap-0 bg-[#F5EDE4] border border-brand-brown/10 rounded-3xl overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+            >
+              <div className="relative aspect-[5/4] min-h-[220px]">
+                <Image
+                  src="/images/swiece/swiece-wszystkie-5x4-foto.webp"
+                  alt="Ręcznie odlewane świece z wosku pszczelego z Jankesowej Pasieki"
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                />
+              </div>
+              <div className="p-7 sm:p-9 flex flex-col justify-center">
+                <div className="uppercase text-xs tracking-[2px] text-brand-gold mb-2">Z NASZEJ PASIEKI</div>
+                <h2 className="font-serif text-3xl text-brand-brown tracking-tight mb-3">Świece z wosku pszczelego</h2>
+                <p className="text-sm leading-relaxed text-[#374151] mb-4">
+                  Ręcznie odlewane z naszego wosku, z pasieki w Topolnie na Kujawach. Wliczają się do darmowej wysyłki od 60 zł.
+                </p>
+                <span className="text-sm font-medium text-brand-gold">Zobacz świece →</span>
+              </div>
+            </Link>
+          </div>
       </section>
 
       <section className="max-w-6xl mx-auto px-6 pt-16 pb-12">
@@ -202,12 +232,14 @@ export default async function HomePage() {
         source={googleReviews.source}
       />
 
-      <section className="bg-brand-green text-white py-16">
+      <Faq />
+
+      <section className="bg-[#140c05] text-[#fbf7f0] py-16 sm:py-20">
         <div className="max-w-xl mx-auto text-center px-6">
           <h2 className="font-serif text-4xl tracking-tight mb-4">Chcesz poznać pełną ofertę?</h2>
           <p className="text-white/80 mb-8">W naszej pasiece znajdziesz najwyższej jakości miody oraz wyjątkowe produkty pszczele z kujawskich terenów nadwiślańskich.</p>
           <Link href="/produkty">
-            <Button variant="primary" size="lg" className="bg-white text-brand-green hover:bg-white/90">Przeglądaj miody i produkty</Button>
+            <Button variant="primary" size="lg" className="!bg-[#d98a12] !text-[#140c05] hover:!bg-[#f0a81c]">Przeglądaj miody i produkty</Button>
           </Link>
         </div>
       </section>

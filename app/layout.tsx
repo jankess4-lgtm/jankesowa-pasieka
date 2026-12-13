@@ -11,6 +11,7 @@ import Footer from "@/components/Footer";
 import GoogleAdsScripts from "@/components/GoogleAdsScripts";
 import CookieBanner from "@/components/CookieBanner";
 import AdsClickIdCapture from "@/components/AdsClickIdCapture";
+import TrafficSourceCapture from "@/components/TrafficSourceCapture";
 import { CONSENT_STORAGE_KEY } from "@/lib/consent";
 import { organizationJsonLd, jsonLdString } from "@/lib/structured-data";
 
@@ -103,6 +104,7 @@ export default function RootLayout({
       <body className="min-h-screen bg-[#fbf7f0] text-[#1F2937] antialiased">
         <GoogleAdsScripts />
         <AdsClickIdCapture />
+        <TrafficSourceCapture />
         <AnnouncementBar />
         <Navbar />
         <main>{children}</main>

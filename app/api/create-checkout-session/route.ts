@@ -5,6 +5,7 @@ import { products, packingUnits, findBundleForCartId, parseBundleCartIdFor, bund
 import { shippingUnitCost, qualifiesForFreeShipping, type DeliveryMethod } from "@/lib/shipping";
 import { checkDiscountCode, type ResolvedDiscount } from "@/lib/discounts";
 import { appendClickIdsToUrl, sanitizeClickIds } from "@/lib/ads-click-ids";
+import { trafficAttributionToStripeMetadata } from "@/lib/traffic-source";
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
   apiVersion: "2024-06-20",
@@ -12,7 +13,9 @@ const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
 
 export async function POST(request: NextRequest) {
   try {
-    const { items, customer, discountCode, clickIds } = await request.json();
+    const { items, customer, discountCode, clickIds, trafficSource } = await request.json();
+    // Źródło wejścia klienta (first touch) – tylko do metadanych zamówienia w Stripe
+    const trafficMeta = trafficAttributionToStripeMetadata(trafficSource);
 
     console.log("Full cart items received:", JSON.stringify(items, null, 2));
 
@@ -256,6 +259,7 @@ export async function POST(request: NextRequest) {
         brand_color: "#D97706",
         logo: logoUrl,
         ...deliveryMeta,
+        ...trafficMeta,
       },
       payment_intent_data: {
         metadata: {
@@ -263,6 +267,7 @@ export async function POST(request: NextRequest) {
           brand_color: "#D97706",
           logo: logoUrl,
           ...deliveryMeta,
+          ...trafficMeta,
         },
       },
       custom_text: {

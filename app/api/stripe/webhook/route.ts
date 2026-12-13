@@ -48,6 +48,9 @@ export async function POST(request: NextRequest) {
         ? `${session.shipping_details.address.line1 || ''}, ${session.shipping_details.address.postal_code || ''} ${session.shipping_details.address.city || ''}`
         : null,
       discountCode: session.metadata?.discount_code || null,
+      trafficSource: session.metadata?.traffic_source || null,
+      trafficReferrer: session.metadata?.traffic_referrer || null,
+      trafficLanding: session.metadata?.traffic_landing || null,
       discountAmount: (session.total_details?.amount_discount || 0) / 100,
       // z kodem rabatowym dostawa jest opcją wysyłki Stripe, a nie pozycją
       shippingOptionAmount: (session.shipping_cost?.amount_total || 0) / 100,
@@ -103,6 +106,15 @@ export async function POST(request: NextRequest) {
   return NextResponse.json({ received: true });
 }
 
+function escapeHtml(value: unknown): string {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
 // Email
 async function sendAdminEmail(order: any) {
   try {
@@ -138,6 +150,7 @@ async function sendAdminEmail(order: any) {
         <p><strong>Metoda:</strong> ${order.deliveryMethod === "parcel" ? "Paczkomat InPost" : order.deliveryMethod}</p>
         ${order.parcelLocker ? `<p><strong>Paczkomat:</strong> ${order.parcelLocker}</p>` : ''}
         ${order.address ? `<p><strong>Adres:</strong> ${order.address}</p>` : ''}
+        ${order.trafficSource ? `<p><strong>Źródło wejścia:</strong> ${escapeHtml(order.trafficSource)}${order.trafficReferrer ? ` (${escapeHtml(order.trafficReferrer)})` : ''}${order.trafficLanding ? `, strona wejścia: ${escapeHtml(order.trafficLanding)}` : ''}</p>` : ''}
         
         <hr>
         <p>Szczegóły zamówienia znajdziesz w <a href="https://dashboard.stripe.com">Stripe Dashboard</a>.</p>

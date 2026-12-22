@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import ProductActions from "./ProductActions";
 import ShippingNote from "@/components/ShippingNote";
+import HoneyBundleCallout from "@/components/HoneyBundleCallout";
 import TrustSignals from "@/components/TrustSignals";
 import BundleActions from "./BundleActions";
 import CandleBundleActions from "./CandleBundleActions";
@@ -363,6 +364,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
               ) : (
                 <ProductActions product={product} isAvailable={isAvailable} />
               )}
+              {product.category === "miody" && <HoneyBundleCallout />}
               <ShippingNote />
               <TrustSignals />
             </div>

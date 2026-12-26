@@ -77,6 +77,9 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                   ))}
                 </ul>
               )}
+              {section.afterList?.map((paragraph, i) => (
+                <p key={i}><RichText text={paragraph} /></p>
+              ))}
             </section>
           ))}
         </div>

@@ -2,6 +2,8 @@ export interface BlogSection {
   heading: string;
   paragraphs: string[];
   list?: string[];
+  /** Optional paragraphs rendered after the list, so the reading order stays natural. */
+  afterList?: string[];
 }
 
 export interface BlogPost {
@@ -17,6 +19,60 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "miod-na-dzien-babci-i-dziadka-prezent-z-pasieki",
+    title: "Miód na Dzień Babci i Dziadka – praktyczny prezent z pasieki",
+    description:
+      "Naturalny miód z pasieki w Topolnie na Dzień Babci i Dziadka (21–22 stycznia). Którą odmianę wybrać, który zestaw sprawdzi się najlepiej i kiedy zamówić przesyłkę.",
+    date: "2026-12-26",
+    image: "/images/pasieka/ramka-miod.webp",
+    imageAlt: "Ramka z plastrem miodu i pszczołami z Jankesowej Pasieki w Topolnie – miód na prezent na Dzień Babci i Dziadka",
+    intro:
+      "Zaraz po świętach i Nowym Roku przychodzi kolejna ważna okazja – 21 i 22 stycznia obchodzimy Dzień Babci i Dziadka. Wielu z nas szuka wtedy prezentu, który nie trafi na dno szuflady, tylko naprawdę się przyda każdego dnia. Słoik naturalnego miodu z małej pasieki ma tę zaletę, że smakuje, rozgrzewa w środku zimy i starcza na długie tygodnie. Poniżej podpowiadam, co z naszej pasieki w Topolnie, na Kujawach, najlepiej sprawdza się na tę okazję i kiedy złożyć zamówienie, żeby paczka zdążyła na czas.",
+    sections: [
+      {
+        heading: "Którą odmianę miodu wybrać dla Babci i Dziadka?",
+        paragraphs: [
+          "Zimą nasze miody z tegorocznego sezonu są już naturalnie skrystalizowane – to najlepszy znak, że nie były przegrzewane ani filtrowane. Taki miód łatwo nabrać łyżeczką, nie kapie z pieczywa i świetnie rozpuszcza się w przestudzonej herbacie. Wybór zależy głównie od smaku:",
+        ],
+        list: [
+          "[Miód akacjowy](/produkty/miod-akacjowy-900ml) – jasny, najłagodniejszy w smaku i bardzo delikatny. Świetnie sprawdza się do herbaty z cytryną albo owsianki, bo nie przytłacza smaku napoju.",
+          "[Miód rzepakowo-mniszkowy](/produkty/miod-rzepakowo-mniszkowy-900ml) – dzięki drobnej krystalizacji jest gładki, kremowy i świetnie się smaruje na chlebku. Nie spływa z kromki ani z łyżeczki, co starsze osoby bardzo sobie cenią.",
+          "[Miód wielokwiatowy](/produkty/miod-wielokwiatowy-900ml) – klasyczny, bogatszy smak kujawskich łąk nad Wisłą, idealny dla kogoś, kto lubi tradycyjny miód z dzieciństwa.",
+        ],
+      },
+      {
+        heading: "Gotowy zestaw prezentowy czy zapas na całą zimę?",
+        paragraphs: [
+          "Jeśli nie chcesz zgadywać jednej odmiany albo szukasz prezentu od razu gotowego do wręczenia, najwygodniej sięgnąć po zestaw:",
+        ],
+        list: [
+          "[Zestaw w pudełku z kokardą (3 małe słoiki po 350 ml)](/produkty/zestaw-swiateczny-3-male-sloiki) – 89 zł – elegancki, gotowy prezent bez dodatkowego pakowania. Pozwala spróbować różnych smaków bez dużych, ciężkich słoików.",
+          "[Zestaw 3 małych słoików 350 ml](/produkty/zestaw-3-malych-sloikow-miodu-350ml) – 80 zł – ten sam wybór trzech odmian w prostszym wydaniu, jeśli pakujesz prezent po swojemu.",
+          "[Zestaw 2 dużych słoików 900 ml](/produkty/zestaw-2-sloikow-miodu-900ml) (2,4 kg miodu) – 95 zł – konkretny zapas dla domu, w którym miód stoi na stole codziennie.",
+          "[Zestaw 3 dużych słoików 900 ml](/produkty/zestaw-3-duzych-sloikow-miodu-900ml) (3,6 kg miodu) – 135 zł zamiast 150 zł – największa oszczędność (15 zł mniej niż przy zakupie osobno) i solidny prezent dla obojga Dziadków na resztę zimy i przedwiośnie.",
+        ],
+        afterList: [
+          "Wszystkie zestawy kompletujesz samodzielnie spośród odmian dostępnych w pasiece, a każdy z nich łapie się na darmową wysyłkę (od 60 zł). Jako drobny dodatek obok słoika można dorzucić ręcznie robione [świece z wosku pszczelego](/produkty#swiece), które dają ciepłe światło i delikatny, naturalny zapach miodu.",
+        ],
+      },
+      {
+        heading: "Kiedy zamówić, żeby zdążyć na 21 i 22 stycznia?",
+        paragraphs: [
+          "Paczki z Topolna wysyłamy paczkomatem lub kurierem w 1–3 dni robocze. Żeby prezent dotarł spokojnie przed Dniem Babci i Dziadka, najlepiej zamówić go najpóźniej między 15 a 17 stycznia – bez stresu na ostatnią chwilę.",
+          "Jeśli jesteś z okolicy, możesz też umówić bezpłatny odbiór osobisty w Topolnie, Świeciu lub Bydgoszczy.",
+        ],
+      },
+    ],
+    cta: {
+      text: "Zobacz zestawy i miody dostępne w sklepie – kompletujesz odmiany prosto z naszej pasieki, z darmową wysyłką od 60 zł.",
+      links: [
+        { href: "/produkty/zestaw-swiateczny-3-male-sloiki", label: "Zestaw prezentowy 3 × 350 ml (89 zł)" },
+        { href: "/produkty/zestaw-3-duzych-sloikow-miodu-900ml", label: "Zestaw 3 dużych słoików (135 zł)" },
+        { href: "/produkty", label: "Wszystkie miody z pasieki" },
+      ],
+    },
+  },
   {
     slug: "miod-na-grudniowe-wieczory-i-pod-choinke",
     title: "Miód na grudniowe wieczory i pod choinkę",

@@ -22,7 +22,7 @@ const FAQ_ITEMS: { q: string; a: string }[] = [
   },
   {
     q: "Jak długo trwa realizacja zamówienia?",
-    a: "Wysyłamy w ciągu 1–3 dni roboczych od zaksięgowania płatności. W grudniu u przewoźników bywa tłoczno, dlatego zamówienie na prezent warto złożyć z zapasem, najpóźniej na około tydzień przed Wigilią.",
+    a: "Wysyłamy w ciągu 1–3 dni roboczych od zaksięgowania płatności.",
   },
 ];
 

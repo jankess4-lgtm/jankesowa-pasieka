@@ -173,7 +173,7 @@ function getProductDetails(product: Product): ProductDetails {
         { label: "Wysyłka", value: "Darmowa – zestaw jest powyżej 60 zł" },
         { label: "Pochodzenie", value: "Pasieka w Topolnie nad Wisłą" },
       ],
-      whyBuy: "Gotowy prezent na święta – trzy małe słoiki, pudełko i kokarda, bez dodatkowego pakowania.",
+      whyBuy: "Gotowy prezent – trzy małe słoiki, pudełko i kokarda, bez dodatkowego pakowania.",
     };
   }
 

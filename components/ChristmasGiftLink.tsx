@@ -17,7 +17,7 @@ export default function ChristmasGiftLink() {
         />
       </div>
       <div className="flex flex-col justify-center">
-        <div className="uppercase text-[10px] tracking-[2px] text-brand-gold mb-1">Na święta</div>
+        <div className="uppercase text-[10px] tracking-[2px] text-brand-gold mb-1">Z bloga</div>
         <h3 className="font-serif text-2xl text-brand-brown tracking-tight group-hover:text-brand-gold transition-colors">
           Miód na prezent świąteczny – jak wybrać
         </h3>

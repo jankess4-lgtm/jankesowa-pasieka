@@ -137,17 +137,17 @@ export const products: Product[] = [
   },
   {
     id: 22,
-    name: "Zestaw świąteczny – 3 małe słoiki miodu w pudełku z kokardą",
+    name: "Zestaw prezentowy – 3 małe słoiki miodu w pudełku z kokardą",
     slug: "zestaw-swiateczny-3-male-sloiki",
-    description: "Trzy małe słoiki miodu (po 0,49 kg) w pudełku przewiązanym kokardą. Gotowy prezent z pasieki na święta – odmiany wybierasz sam. Wysyłka jest darmowa.",
-    longDescription: "Zestaw świąteczny z naszej pasieki w Topolnie: trzy słoiki miodu 350 ml (0,49 kg) w pudełku przewiązanym kokardą. Sam wybierasz odmiany spośród tych, które właśnie mamy – możesz też wziąć kilka takich samych. To spokojny, praktyczny prezent na stół, bez kombinowania z pakowaniem. Wysyłka jest darmowa. Miód naturalny, niepasteryzowany, w szklanych słoikach. Pudełko i kokarda są w cenie.",
+    description: "Trzy małe słoiki miodu (po 0,49 kg) w pudełku przewiązanym kokardą. Gotowy prezent z pasieki – odmiany wybierasz sam. Wysyłka jest darmowa.",
+    longDescription: "Zestaw prezentowy z naszej pasieki w Topolnie: trzy słoiki miodu 350 ml (0,49 kg) w pudełku przewiązanym kokardą. Sam wybierasz odmiany spośród tych, które właśnie mamy – możesz też wziąć kilka takich samych. To spokojny, praktyczny prezent na stół, bez kombinowania z pakowaniem. Wysyłka jest darmowa. Miód naturalny, niepasteryzowany, w szklanych słoikach. Pudełko i kokarda są w cenie.",
     price: 89,
     unit: "3 × 350 ml (3 × 0,49 kg)",
     category: "zestawy",
     image: "/images/miod-akacjowy-0-49-kg.webp",
     inStock: 15,
     available: true,
-    badgeText: "Na święta",
+    badgeText: "Na prezent",
   },
   {
     id: 23,
@@ -336,7 +336,7 @@ export const BUNDLES: BundleConfig[] = [
   },
   {
     id: 22, count: 3, varietyUnit: "350 ml (0,49 kg)", price: 89, regularPrice: 90,
-    cartBase: 3000000, labelPrefix: "Zestaw świąteczny 3 × 350 ml", jarLabel: "350 ml", jarShort: "0,49 kg",
+    cartBase: 3000000, labelPrefix: "Zestaw prezentowy 3 × 350 ml", jarLabel: "350 ml", jarShort: "0,49 kg",
     feedNetWeightKg: 1.47, feedPackagingKg: 0.8,
   },
   {

@@ -6,7 +6,7 @@ import ChristmasGiftLink from "@/components/ChristmasGiftLink";
 import Reveal from "@/components/Reveal";
 
 const GIFT_SETS: { id: number; title: string; line: string }[] = [
-  { id: 22, title: "Zestaw świąteczny", line: "3 małe słoiki miodu w pudełku z kokardą" },
+  { id: 22, title: "Zestaw prezentowy", line: "3 małe słoiki miodu w pudełku z kokardą" },
   { id: 21, title: "Zestaw 3 małych słoików", line: "3 × 350 ml, odmiany wybierasz sam" },
   { id: 20, title: "Zestaw 2 dużych słoików", line: "2 × 1,2 kg, odmiany wybierasz sam" },
   { id: 23, title: "Zestaw 3 dużych słoików", line: "3 × 1,2 kg zamiast 150 zł, odmiany wybierasz sam" },
@@ -26,7 +26,7 @@ export default function GiftSection() {
         <Reveal>
           <div className="max-w-2xl">
             <div className="uppercase text-xs tracking-[0.2em] text-[#9a5b08] mb-2">Na prezent</div>
-            <h2 className="font-serif text-3xl sm:text-4xl text-[#2a1a0a] tracking-tight">Miód pod choinkę</h2>
+            <h2 className="font-serif text-3xl sm:text-4xl text-[#2a1a0a] tracking-tight">Miód na prezent</h2>
             <p className="mt-3 text-[15px] leading-relaxed text-[#4b3a28]">
               Naturalny miód w szklanym słoiku to spokojny, praktyczny prezent. W każdym zestawie sam wybierasz odmiany,
               a wysyłka jest darmowa.

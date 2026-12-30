@@ -4,6 +4,7 @@ import { Resend } from "resend";
 import { decrementStock } from "@/lib/inventory";
 import { scheduleReviewRequestEmail } from "@/lib/review-request";
 import { sendOrderConfirmationEmail } from "@/lib/order-confirmation";
+import { deliveryDetailsLines, resolveOrderDelivery } from "@/lib/order-delivery";
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, {
   apiVersion: "2024-06-20",
@@ -29,6 +30,8 @@ export async function POST(request: NextRequest) {
     const session = event.data.object as Stripe.Checkout.Session;
     const lineItems = await stripe.checkout.sessions.listLineItems(session.id);
 
+    const delivery = await resolveOrderDelivery(session, (id) => stripe.paymentIntents.retrieve(id));
+
     const orderInfo = {
       orderId: session.metadata?.orderRef || session.id.slice(-8).toUpperCase(),
       customerName: session.customer_details?.name || 
@@ -38,15 +41,11 @@ export async function POST(request: NextRequest) {
       customerEmail: session.customer_details?.email || 
                      session.customer_email || 
                      "Brak",
-      customerPhone: session.metadata?.customer_phone || 
-                     session.customer_details?.phone || 
-                     "Brak",
+      customerPhone: delivery.customerPhone,
       totalAmount: (session.amount_total || 0) / 100,
-      deliveryMethod: session.metadata?.delivery_method || "Nie określono",
-      parcelLocker: session.metadata?.parcel_locker,
-      address: session.shipping_details?.address 
-        ? `${session.shipping_details.address.line1 || ''}, ${session.shipping_details.address.postal_code || ''} ${session.shipping_details.address.city || ''}`
-        : null,
+      deliveryMethod: delivery.deliveryMethod,
+      parcelLocker: delivery.parcelLocker,
+      address: delivery.address,
       discountCode: session.metadata?.discount_code || null,
       trafficSource: session.metadata?.traffic_source || null,
       trafficReferrer: session.metadata?.traffic_referrer || null,
@@ -118,6 +117,7 @@ function escapeHtml(value: unknown): string {
 // Email
 async function sendAdminEmail(order: any) {
   try {
+    const deliveryLines = deliveryDetailsLines(order);
     const productsHtml = order.products.map((p: any) => 
       `<li>${p.quantity} × ${p.name} — ${p.amount} zł</li>`
     ).join('');
@@ -147,9 +147,10 @@ async function sendAdminEmail(order: any) {
         <h3>Razem do zapłaty: <strong>${order.totalAmount} zł</strong></h3>
         
         <h3>Dostawa</h3>
-        <p><strong>Metoda:</strong> ${order.deliveryMethod === "parcel" ? "Paczkomat InPost" : order.deliveryMethod}</p>
+        ${deliveryLines ? deliveryLines.map(line => `<p>${escapeHtml(line)}</p>`).join('') : `
+        <p><strong>Metoda:</strong> ${order.deliveryMethod}</p>
         ${order.parcelLocker ? `<p><strong>Paczkomat:</strong> ${order.parcelLocker}</p>` : ''}
-        ${order.address ? `<p><strong>Adres:</strong> ${order.address}</p>` : ''}
+        ${order.address ? `<p><strong>Adres:</strong> ${order.address}</p>` : ''}`}
         ${order.trafficSource ? `<p><strong>Źródło wejścia:</strong> ${escapeHtml(order.trafficSource)}${order.trafficReferrer ? ` (${escapeHtml(order.trafficReferrer)})` : ''}${order.trafficLanding ? `, strona wejścia: ${escapeHtml(order.trafficLanding)}` : ''}</p>` : ''}
         
         <hr>

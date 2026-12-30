@@ -58,7 +58,7 @@ export default function ONasPage() {
           </p>
 
           <p className="mb-6">
-            Stosujemy wyłącznie naturalne metody hodowli – nie używamy antybiotyków ani syntetycznych środków. Miód zbieramy wyłącznie z dojrzałych plastrów, wirowany na zimno, bez pasteryzacji i mieszania. Pasieka posiada weterynaryjny numer identyfikacyjny i regularnie poddaje produkty badaniom laboratoryjnym.
+            Stosujemy wyłącznie naturalne metody hodowli – nie używamy antybiotyków ani syntetycznych środków. Miód zbieramy wyłącznie z dojrzałych plastrów, wirowany na zimno, bez pasteryzacji i mieszania. Pasieka posiada weterynaryjny numer identyfikacyjny i jest pod nadzorem Powiatowego Lekarza Weterynarii.
           </p>
 
           <p>
@@ -90,7 +90,7 @@ export default function ONasPage() {
                 <span className="font-medium text-brand-brown">Najwyższa jakość</span>
               </div>
               <p className="text-sm leading-relaxed text-[#374151]">
-                Miód tylko z dojrzałych plastrów. Wirowany na zimno, bez pasteryzacji i mieszania. Regularne badania laboratoryjne i weterynaryjny numer identyfikacyjny.
+                Miód tylko z dojrzałych plastrów. Wirowany na zimno, bez pasteryzacji i mieszania. Weterynaryjny numer identyfikacyjny i nadzór Powiatowego Lekarza Weterynarii.
               </p>
             </div>
             <div>

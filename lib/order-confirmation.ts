@@ -1,4 +1,5 @@
 import { Resend } from "resend";
+import { deliveryDetailsLines } from "./order-delivery";
 
 /** Same verified From as other customer-facing Resend messages (contact, review request). */
 export const ORDER_CONFIRMATION_FROM = "Jankesowa Pasieka <kontakt@jankesowapasieka.pl>";
@@ -20,6 +21,7 @@ export type OrderConfirmationInput = {
   deliveryMethod?: string | null;
   parcelLocker?: string | null;
   address?: string | null;
+  customerPhone?: string | null;
   discountCode?: string | null;
   discountAmount?: number;
   shippingOptionAmount?: number;
@@ -93,37 +95,19 @@ function shippingLabel(method?: string | null): string {
 function deliveryText(order: OrderConfirmationInput): { text: string; html: string } {
   const method = order.deliveryMethod || "";
 
-  if (method === "parcel") {
-    const locker = (order.parcelLocker || "").trim();
-    const lockerLine = locker
-      ? `Przesyłkę wyślę do Paczkomatu InPost: ${locker}.`
-      : "Przesyłkę wyślę do wybranego Paczkomatu InPost.";
-    const rest =
-      "Zwykle nadaję paczkę w ciągu 1–2 dni roboczych. Numer przesyłki oraz informacje o odbiorze InPost wyśle osobno — SMS-em, e-mailem albo w aplikacji.";
-    const text = `${lockerLine}\n\n${rest}`;
-    const lockerHtml = locker
-      ? `Przesyłkę wyślę do Paczkomatu InPost: <strong>${escapeHtml(locker)}</strong>.`
-      : "Przesyłkę wyślę do wybranego Paczkomatu InPost.";
+  if (method === "parcel" || method === "address") {
+    const lines = deliveryDetailsLines(order) || [];
+    const rest = method === "parcel"
+      ? "Zwykle nadaję paczkę w ciągu 1–2 dni roboczych. Numer przesyłki oraz informacje o odbiorze InPost wyśle osobno — SMS-em, e-mailem albo w aplikacji."
+      : "Zwykle nadaję paczkę w ciągu 1–2 dni roboczych. Numer przesyłki i powiadomienia o doręczeniu prześle osobno przewoźnik.";
+    const text = `${lines.join("\n")}\n\n${rest}`;
+    const detailsHtml = [
+      `<strong>${escapeHtml(lines[0])}</strong>`,
+      ...lines.slice(1).map(escapeHtml),
+    ].join("<br />");
     return {
       text,
-      html: `<p style="margin:0 0 12px;font-size:17px;line-height:1.6;">${lockerHtml}</p><p style="margin:0;font-size:17px;line-height:1.6;">${rest}</p>`,
-    };
-  }
-
-  if (method === "address") {
-    const address = (order.address || "").trim();
-    const intro = address
-      ? `Przesyłkę wyślę kurierem pod adres:\n${address}`
-      : "Przesyłkę wyślę kurierem pod podany adres.";
-    const rest =
-      "Zwykle nadaję paczkę w ciągu 1–2 dni roboczych. Numer przesyłki i powiadomienia o doręczeniu prześle osobno przewoźnik.";
-    const text = `${intro}\n\n${rest}`;
-    const introHtml = address
-      ? `Przesyłkę wyślę kurierem pod adres:<br /><strong>${escapeHtml(address)}</strong>`
-      : "Przesyłkę wyślę kurierem pod podany adres.";
-    return {
-      text,
-      html: `<p style="margin:0 0 12px;font-size:17px;line-height:1.6;">${introHtml}</p><p style="margin:0;font-size:17px;line-height:1.6;">${rest}</p>`,
+      html: `<p style="margin:0 0 12px;font-size:17px;line-height:1.6;">${detailsHtml}</p><p style="margin:0;font-size:17px;line-height:1.6;">${rest}</p>`,
     };
   }
 

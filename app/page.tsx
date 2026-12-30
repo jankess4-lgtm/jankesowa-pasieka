@@ -48,7 +48,7 @@ const benefits = [
   {
     icon: Heart,
     title: "Naturalne metody",
-    desc: "Bez antybiotyków i syntetycznych środków. Regularne badania laboratoryjne i weterynaryjny numer identyfikacyjny.",
+    desc: "Bez antybiotyków i syntetycznych środków. Weterynaryjny numer identyfikacyjny i nadzór Powiatowego Lekarza Weterynarii.",
   },
 ];
 

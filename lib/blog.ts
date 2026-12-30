@@ -20,6 +20,40 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "co-zostalo-w-pasiece-zima-2027",
+    title: "Co jeszcze zostało w pasiece na zimę – miody z sezonu 2026",
+    description: "Zima w pasiece w Topolnie i ostatnie miody z sezonu 2026: rzepakowo-mniszkowy, akacjowy i wielokwiatowy. Sprawdź, co jeszcze zostało na półkach.",
+    date: "2027-01-02",
+    image: "/images/pasieka/ramka-miod-hero.webp",
+    imageAlt: "Ramka z plastrem miodu i pszczołami z Jankesowej Pasieki w Topolnie",
+    intro: "Zima to w pasiece czas ciszy. Pszczoły siedzą zbite w kłąb i grzeją się nawzajem, a ja zaglądam do spiżarni i liczę, ile słoików z ubiegłego sezonu jeszcze stoi na półkach. W tym roku jest ich już niewiele.",
+    sections: [
+      {
+        heading: "",
+        paragraphs: [
+          "Miód lipowy i nawłociowy rozeszły się jeszcze przed świętami. Plastrów miodu też już nie ma. Następne będą dopiero, gdy pszczoły zbiorą nowy nektar, czyli latem.",
+          "Na półkach zostały jeszcze:",
+        ],
+        list: [
+          "[miód rzepakowo-mniszkowy](/produkty/miod-rzepakowo-mniszkowy-900ml), kremowy i świetnie się smaruje na chlebie, w dużych i małych słoikach;",
+          "[miód akacjowy](/produkty/miod-akacjowy-900ml), najdelikatniejszy i długo zostaje płynny, w dużych i małych słoikach;",
+          "[miód wielokwiatowy](/produkty/miod-wielokwiatowy-900ml), ostatnie kilka dużych słoików.",
+        ],
+        afterList: [
+          "Jeśli lubisz mieć w domu zapas na resztę zimy, to dobry moment. Najkorzystniej wychodzi [zestaw trzech dużych słoików](/produkty/zestaw-3-duzych-sloikow-miodu-900ml) za 135 zł, w którym sam wybierasz rodzaje. Przy zakupach od 60 zł wysyłka jest gratis.",
+          "Zimą miody naturalnie się krystalizują i to dobry znak, że są prawdziwe. Jeśli wolisz miód płynny, wystarczy postawić słoik w ciepłej wodzie, najwyżej w 40°C.",
+          "Dziękuję wszystkim, którzy w tym roku zamówili miód z naszej pasieki w Topolnie. Do zobaczenia przy nowym miodobraniu.",
+        ],
+      },
+    ],
+    cta: {
+      text: "",
+      links: [
+        { href: "/produkty", label: "Zobacz dostępne miody" },
+      ],
+    },
+  },
+  {
     slug: "miod-na-dzien-babci-i-dziadka-prezent-z-pasieki",
     title: "Miód na Dzień Babci i Dziadka – praktyczny prezent z pasieki",
     description:

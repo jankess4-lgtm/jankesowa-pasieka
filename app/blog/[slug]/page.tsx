@@ -66,7 +66,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
           <p className="text-lg"><RichText text={post.intro} /></p>
           {post.sections.map((section) => (
             <section key={section.heading} className="space-y-4">
-              <h2 className="font-serif text-2xl md:text-3xl text-brand-brown pt-6">{section.heading}</h2>
+              {section.heading && <h2 className="font-serif text-2xl md:text-3xl text-brand-brown pt-6">{section.heading}</h2>}
               {section.paragraphs.map((paragraph, i) => (
                 <p key={i}><RichText text={paragraph} /></p>
               ))}
@@ -86,7 +86,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
 
         <div className="mt-14 bg-brand-green text-white rounded-3xl p-8 md:p-10 text-center">
           <h2 className="font-serif text-3xl mb-3">Miód prosto z naszej pasieki</h2>
-          <p className="text-white/80 mb-7">{post.cta.text}</p>
+          {post.cta.text ? <p className="text-white/80 mb-7">{post.cta.text}</p> : <div className="mb-7" />}
           <div className="flex flex-col sm:flex-row flex-wrap gap-3 justify-center">
             {post.cta.links.map((l) => (
               <Link key={l.href} href={l.href}>

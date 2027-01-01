@@ -242,7 +242,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Na zimę i pod choinkę",
         paragraphs: [
           "Jeśli chcesz mieć naturalny miód na całą zimę, do herbaty z cytryną albo na prezent pod choinkę, to dobry moment, żeby go zamówić. W sklepie duży słoik wielokwiatowego albo rzepakowo-mniszkowego kosztuje 50 zł, akacjowego 60 zł. Wysyłamy paczkomatem (14 zł) lub kurierem (16 zł), a od 60 zł wartości produktów wysyłka jest darmowa.",
-          "Można też odebrać osobiście: w pasiece w Topolnie (po umówieniu), w Bydgoszczy przy ul. Jagiellońskiej koło hotelu City (w dni robocze po 15:00, po telefonie) oraz w Świeciu (zawsze po wcześniejszym kontakcie). Dla mieszkańców Świecia, powiatu świeckiego oraz Chełmna i okolic duży słoik 1,2 kg kosztuje 45 zł przy odbiorze osobistym po umówieniu telefonicznym – do 31 grudnia 2026 r. Ta cena nie dotyczy zamówień przez sklep.",
+          "Można też odebrać osobiście: w pasiece w Topolnie (po umówieniu), w Bydgoszczy przy ul. Jagiellońskiej koło hotelu City (w dni robocze po 15:00, po telefonie) oraz w Świeciu (zawsze po wcześniejszym kontakcie). Dla mieszkańców Świecia, powiatu świeckiego oraz Chełmna i okolic duży słoik 1,2 kg kosztuje 45 zł przy odbiorze osobistym po umówieniu telefonicznym – do 31 grudnia 2027 r. Ta cena nie dotyczy zamówień przez sklep.",
           "Jeśli chcesz zrobić większy zapas, [zestaw 3 dużych słoików miodu](/produkty/zestaw-3-duzych-sloikow-miodu-900ml) (3 × 1,2 kg) jest za 135 zł zamiast 150 zł. Oszczędzasz 15 zł, a wysyłka jest już darmowa.",
         ],
       },
@@ -547,7 +547,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Odbiór w Świeciu i okolice Torunia",
         paragraphs: [
           "W Świeciu miód można odebrać osobiście, zawsze po wcześniejszym kontakcie telefonicznym pod numer +48 514 070 298. Umówimy termin i miejsce przekazania.",
-          "Dla mieszkańców Świecia, powiatu świeckiego oraz Chełmna i okolic duży słoik 1,2 kg kosztuje przy odbiorze osobistym 45 zł (do 31 grudnia 2026 r.), po umówieniu telefonicznym. Ta promocja nie dotyczy zamówień przez sklep internetowy.",
+          "Dla mieszkańców Świecia, powiatu świeckiego oraz Chełmna i okolic duży słoik 1,2 kg kosztuje przy odbiorze osobistym 45 zł (do 31 grudnia 2027 r.), po umówieniu telefonicznym. Ta promocja nie dotyczy zamówień przez sklep internetowy.",
           "Z Torunia do Topolna jest niedaleko, więc wiele osób łączy zakup miodu z wycieczką nad Wisłę – okolice Topolna i Chełmna to piękne tereny na spacer czy rower. Jeśli nie masz czasu na przyjazd, wybierz odbiór w Bydgoszczy albo wysyłkę.",
         ],
       },

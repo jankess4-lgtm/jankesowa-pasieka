@@ -1147,7 +1147,7 @@ export default function KoszykPage() {
                               applyDiscount();
                             }
                           }}
-                          placeholder="np. FIRMA10"
+                          placeholder="Wpisz kod rabatowy"
                           autoComplete="off"
                           autoCapitalize="characters"
                           className={`${inputClass(!!discountError)} py-2.5 uppercase`}

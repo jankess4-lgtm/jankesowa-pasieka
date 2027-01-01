@@ -26,7 +26,7 @@ const KNOWN_CODES: Record<string, CodeConfig> = {
     name: "Rabat dla firm 10%",
     percentOff: 10,
     minProducts: 200,
-    expiresAt: 1798757999, // 2026-12-31 23:59:59 czasu polskiego (UTC+1)
+    expiresAt: 1830293999, // 2027-12-31 23:59:59 czasu polskiego (UTC+1)
   },
 };
 
@@ -168,7 +168,23 @@ async function findPromotionCode(stripe: Stripe, code: string): Promise<Stripe.P
 
   // Kod wyłączony w Stripe (albo wygasły) – nie odtwarzamy go
   const any = await stripe.promotionCodes.list({ code, limit: 1 });
-  if (any.data.length > 0) return any.data[0];
+  if (any.data.length > 0) {
+    const previous = any.data[0];
+    const cfg = KNOWN_CODES[code];
+    // Jednorazowe przedłużenie na 2027 r. kodu FIRMA10, który wygasł 31.12.2026.
+    // Jeśli nowy kod zostanie później wyłączony, aplikacja go nie odtworzy.
+    if (
+      code === "FIRMA10" &&
+      previous.id === "promo_1Uavs92eUkXZ7l0T7S7vbdww" &&
+      previous.expires_at === 1798757999 &&
+      cfg?.expiresAt &&
+      cfg.expiresAt > previous.expires_at &&
+      cfg.expiresAt * 1000 > Date.now()
+    ) {
+      return ensureKnownCode(stripe, code);
+    }
+    return previous;
+  }
 
   return ensureKnownCode(stripe, code);
 }
